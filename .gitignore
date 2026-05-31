@@ -1,0 +1,32 @@
+# =========================
+# PYTHON STANDART İPTALLERİ
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Sanal ortamlar (Eğer varsa)
+venv/
+env/
+.env
+
+# VS Code ayarları
+.vscode/
+
+# =========================
+# BU PROJEYE ÖZEL İPTALLER
+# =========================
+# Model Ağırlıkları (Çok büyük dosyalar)
+*.pth
+
+# Çıktı Grafikleri
+plots/
+
+# İşlenmemiş ve İşlenmiş Veri Setleri (Klasörler)
+OAS2_*/
+Final_Dataset_3D/
+Processed_Oasis_3D/
+
+# Excel dosyalari (Demografik veriler)
+*.xlsx
